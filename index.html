@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kit Botones con efecto CSS | MNDesign</title>
+    <meta property="og:title" content="Kit Botones con efecto CSS | MNDesign">
+    <link rel="icon" type="image/png" href="Logogrande.png" sizes="32x32">
+    <meta property="og:description" content="Kit de botones con efecto CSS para tu proyecto. Diseños modernos y personalizables para mejorar la experiencia de usuario.">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Anclaje de desplazamiento -->
+    <div id="top"></div>
+
+    <!-- Enlace de salto para accesibilidad -->
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+    <!-- Indicador de progreso de desplazamiento -->
+    <div class="scroll-progress" role="progressbar" aria-label="Progreso de desplazamiento de la página"></div>
+
+    <!-- Efectos de fondo -->
+    <div class="bg-effects" aria-hidden="true">
+        <div class="bg-aurora"></div>
+        <div class="bg-noise"></div>
+        <div class="bg-grid"></div>
+    </div>
+
+    <!-- Encabezado -->
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="#top" class="logo" aria-label="Escaparate de poder CSS">
+                    <div class="logo-icon" aria-hidden="true">⚡</div>
+                    <div class="logo-text">
+                        <span class="logo-title">CSS POWER</span>
+                        <span class="logo-subtitle">Serie de Escaparates</span>
+                    </div>
+                </a>
+
+                <nav class="nav-series" aria-label="Navegación de la serie">
+                    <a href="https://codepen.io/fyildiz1974/pen/azZOOYz" title="Botones" target="_blank"><span
+                            class="nav-part" aria-current="page" title="Parte 1: Botones">01</span></a>
+                    <span class="nav-part upcoming" title="Próximamente: Tarjetas">02</span>
+                    <span class="nav-part upcoming" title="Próximamente: Formularios">03</span>
+                    <span class="nav-part upcoming" title="Próximamente: Navegación">04</span>
+                    <span class="nav-part upcoming" title="Próximamente: Cargadores">05</span>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" class="container">
+
+        <!-- ══════════════════════════════════════════════════════════════════════════
+                SECCIÓN HERO (PRINCIPAL)
+                ══════════════════════════════════════════════════════════════════════════ -->
+        <section class="hero section" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="hero-badge-dot" aria-hidden="true"></span>
+                    <span>Serie CSS Puro • Parte 1 de 12</span>
+                </div>
+
+                <h1 id="hero-title" class="hero-title">
+                    <span class="hero-title-line">El Arte de los</span>
+                    <span class="hero-title-line hero-title-accent">Botones CSS</span>
+                </h1>
+
+                <p class="hero-description">
+                    Descubre lo que el CSS moderno puede lograr. Más de 60 estilos de botones, efectos
+                    y animaciones — todo sin una sola línea de JavaScript.
+                </p>
+
+                <div class="hero-code" aria-label="Fragmento de código">
+                    <span class="hero-code-text">/* botones.css — donde los clics se vuelven arte */</span>
+                </div>
+            </div>
+
+            <div class="hero-visual" aria-hidden="true">
+                <div class="hero-card">
+                    <div class="hero-card-glow"></div>
+                    <div class="hero-card-content">
+                        <div class="hero-card-chip">
+                            <span>BOTONES</span>
+                        </div>
+                        <div class="hero-card-footer">
+                            <span class="hero-card-tag">Más de 60 Estilos</span>
+                            <span class="hero-card-label">PARTE 1</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-particles">
+                    <span></span><span></span><span></span>
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+
+            <div class="scroll-hint" aria-hidden="true">
+                <span>Desliza para explorar</span>
+                <div class="scroll-hint-icon"></div>
+            </div>
+        </section>
+
+        <!-- ══════════════════════════════════════════════════════════════════════════
+                BARRA DE ESTADÍSTICAS
+                ══════════════════════════════════════════════════════════════════════════ -->
+        <div class="stats-bar" role="region" aria-label="Estadísticas del proyecto">
+            <div class="stat">
+                <span class="stat-value">60+</span>
+                <span class="stat-label">Estilos de Botón</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat">
+                <span class="stat-value">10</span>
+                <span class="stat-label">Categorías</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat">
+                <span class="stat-value">0</span>
+                <span class="stat-label">Líneas de JS</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat">
+                <span class="stat-value">25+</span>
+                <span class="stat-label">Funciones CSS</span>
+            </div>
+        </div>
+
+        <!-- ══════════════════════════════════════════════════════════════════════════
+                CATEGORÍAS DE BOTONES
+                ══════════════════════════════════════════════════════════════════════════ -->
+        <section class="section" aria-labelledby="buttons-title">
+            <header class="section-header">
+                <span class="section-badge">✦ Más de 60 Ejemplos</span>
+                <h2 id="buttons-title" class="section-title">Laboratorio de Botones</h2>
+                <p class="section-description">
+                    Desde sutiles efectos de hover hasta animaciones complejas. Cada botón demuestra
+                    una técnica de CSS única. Pasa el cursor, haz clic y explora.
+                </p>
+            </header>
+
+            <div class="categories">
+
+                <!-- ══════════════════════════════════════════════════════════════════
+                        CATEGORÍA 01: Degradado y Color
+                        ══════════════════════════════════════════════════════════════════ -->
+                <article class="category" aria-labelledby="cat-1-title">
+                    <header class="category-header">
+                        <span class="category-number" aria-hidden="true">01</span>
+                        <div class="category-info">
+                            <h3 id="cat-1-title" class="category-title">Degradado y Color</h3>
+                            <p class="category-description">
+                                Manipulación de color usando degradados CSS y funciones de color modernas.
+                            </p>
+                        </div>
+                        <div class="category-tags">
+                            <span class="tag">linear-gradient</span>
+                            <span class="tag">radial-gradient</span>
+                            <span class="tag">conic-gradient</span>
+                            <span class="tag">oklch()</span>
+                        </div>
+                    </header>
+                    <div class="category-grid">
+                        <div class="button-card">
+                            <button class="btn btn-gradient-linear">Lineal</button>
+                            <span class="button-name">Degradado Lineal</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-gradient-radial">Radial</button>
+                            <span class="button-name">Degradado Radial</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-gradient-conic">Cónico</button>
+                            <span class="button-name">Degradado Cónico</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-gradient-animated">Animado</button>
+                            <span class="button-name">Degradado Animado</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-gradient-shift">Desplazado</button>
+                            <span class="button-name">Cambio de Degradado</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-hue-rotate">Rotar Tono</button>
+                            <span class="button-name">Rotación de Matiz</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ══════════════════════════════════════════════════════════════════
+                        CATEGORÍA 02: Borde y Contorno
+                        ══════════════════════════════════════════════════════════════════ -->
+                <article class="category" aria-labelledby="cat-2-title">
+                    <header class="category-header">
+                        <span class="category-number" aria-hidden="true">02</span>
+                        <div class="category-info">
+                            <h3 id="cat-2-title" class="category-title">Borde y Contorno</h3>
+                            <p class="category-description">
+                                Efectos creativos de bordes usando degradados, animaciones y máscaras.
+                            </p>
+                        </div>
+                        <div class="category-tags">
+                            <span class="tag">border</span>
+                            <span class="tag">outline</span>
+                            <span class="tag">mask</span>
+                            <span class="tag">clip-path</span>
+                        </div>
+                    </header>
+                    <div class="category-grid">
+                        <div class="button-card">
+                            <button class="btn btn-border-conic">Cónico</button>
+                            <span class="button-name">Borde Cónico</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-border-gradient">Degradado</button>
+                            <span class="button-name">Borde con Degradado</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-border-dashed">Punteado</button>
+                            <span class="button-name">Punteado Animado</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-border-double">Doble</button>
+                            <span class="button-name">Borde Doble</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-border-reveal">Revelar</button>
+                            <span class="button-name">Revelado de Borde</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-outline-offset">Desfase</button>
+                            <span class="button-name">Contorno Desfasado</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ══════════════════════════════════════════════════════════════════
+                        CATEGORÍA 03: Sombra y Resplandor
+                        ══════════════════════════════════════════════════════════════════ -->
+                <article class="category" aria-labelledby="cat-3-title">
+                    <header class="category-header">
+                        <span class="category-number" aria-hidden="true">03</span>
+                        <div class="category-info">
+                            <h3 id="cat-3-title" class="category-title">Sombra y Resplandor</h3>
+                            <p class="category-description">
+                                Efectos de profundidad y luminancia usando box-shadow y filtros.
+                            </p>
+                        </div>
+                        <div class="category-tags">
+                            <span class="tag">box-shadow</span>
+                            <span class="tag">filter</span>
+                            <span class="tag">drop-shadow</span>
+                        </div>
+                    </header>
+                    <div class="category-grid">
+                        <div class="button-card">
+                            <button class="btn btn-neon">Neón</button>
+                            <span class="button-name">Resplandor Neón</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-shadow-layers">Capas</button>
+                            <span class="button-name">Multicapa</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-shadow-colored">Color</button>
+                            <span class="button-name">Sombra de Color</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-inner-glow">Interno</button>
+                            <span class="button-name">Brillo Interno</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-shadow-lift">Elevar</button>
+                            <span class="button-name">Elevación de Sombra</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-glow-pulse">Pulso</button>
+                            <span class="button-name">Pulso de Brillo</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ══════════════════════════════════════════════════════════════════
+                        CATEGORÍA 04: Transformación y 3D
+                        ══════════════════════════════════════════════════════════════════ -->
+                <article class="category" aria-labelledby="cat-4-title">
+                    <header class="category-header">
+                        <span class="category-number" aria-hidden="true">04</span>
+                        <div class="category-info">
+                            <h3 id="cat-4-title" class="category-title">Transformación y 3D</h3>
+                            <p class="category-description">
+                                Transformaciones espaciales usando transformaciones 3D de CSS y perspectiva.
+                            </p>
+                        </div>
+                        <div class="category-tags">
+                            <span class="tag">transform</span>
+                            <span class="tag">perspective</span>
+                            <span class="tag">rotate3d</span>
+                            <span class="tag">scale</span>
+                        </div>
+                    </header>
+                    <div class="category-grid">
+                        <div class="button-card">
+                            <button class="btn btn-3d-push">Empuje 3D</button>
+                            <span class="button-name">Botón de Presión 3D</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-flip">
+                                <span class="btn-flip-inner">
+                                    <span class="btn-flip-front">Gírame</span>
+                                    <span class="btn-flip-back">¡Girado!</span>
+                                </span>
+                            </button>
+                            <span class="button-name">Tarjeta Giratoria</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-rotate">Rotar</button>
+                            <span class="button-name">Rotación al Pasar</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-scale-bounce">Rebote</button>
+                            <span class="button-name">Escala con Rebote</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-tilt">Inclinación</button>
+                            <span class="button-name">Inclinación con Perspectiva</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-magnetic">Magnético</button>
+                            <span class="button-name">Atracción Magnética</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-shake">Sacudir</button>
+                            <span class="button-name">Efecto de Sacudida</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ══════════════════════════════════════════════════════════════════
+                        CATEGORÍA 05: Animaciones de Relleno
+                        ══════════════════════════════════════════════════════════════════ -->
+                <article class="category" aria-labelledby="cat-5-title">
+                    <header class="category-header">
+                        <span class="category-number" aria-hidden="true">05</span>
+                        <div class="category-info">
+                            <h3 id="cat-5-title" class="category-title">Animaciones de Relleno</h3>
+                            <p class="category-description">
+                                Efectos de relleno dinámicos usando pseudo-elementos y clip-path.
+                            </p>
+                        </div>
+                        <div class="category-tags">
+                            <span class="tag">::before</span>
+                            <span class="tag">::after</span>
+                            <span class="tag">clip-path</span>
+                            <span class="tag">transform</span>
+                        </div>
+                    </header>
+                    <div class="category-grid">
+                        <div class="button-card">
+                            <button class="btn btn-fill-left"><span>Izquierda</span></button>
+                            <span class="button-name">Deslizar a la Izquierda</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-fill-right"><span>Derecha</span></button>
+                            <span class="button-name">Deslizar a la Derecha</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-fill-up"><span>Arriba</span></button>
+                            <span class="button-name">Deslizar hacia Arriba</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-fill-down"><span>Abajo</span></button>
+                            <span class="button-name">Deslizar hacia Abajo</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-fill-radial"><span>Radial</span></button>
+                            <span class="button-name">Relleno Radial</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-fill-diagonal"><span>Diagonal</span></button>
+                            <span class="button-name">Barrido Diagonal</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-fill-curtain"><span>Cortina</span></button>
+                            <span class="button-name">Revelado tipo Cortina</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-fill-liquid"><span>Líquido</span></button>
+                            <span class="button-name">Relleno Líquido</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ══════════════════════════════════════════════════════════════════
+                        CATEGORÍA 06: Efectos de Texto
+                        ══════════════════════════════════════════════════════════════════ -->
+                <article class="category" aria-labelledby="cat-6-title">
+                    <header class="category-header">
+                        <span class="category-number" aria-hidden="true">06</span>
+                        <div class="category-info">
+                            <h3 id="cat-6-title" class="category-title">Efectos de Texto</h3>
+                            <p class="category-description">
+                                Efectos centrados en tipografía usando text-shadow y background-clip.
+                            </p>
+                        </div>
+                        <div class="category-tags">
+                            <span class="tag">text-shadow</span>
+                            <span class="tag">background-clip</span>
+                            <span class="tag">letter-spacing</span>
+                        </div>
+                    </header>
+                    <div class="category-grid">
+                        <div class="button-card">
+                            <button class="btn btn-text-glitch" data-text="ERROR">ERROR</button>
+                            <span class="button-name">Texto con Glitch</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-text-gradient"><span>Degradado</span></button>
+                            <span class="button-name">Texto en Degradado</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-text-shadow">Sombra</button>
+                            <span class="button-name">Sombra de Texto</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-text-expand">Expandir</button>
+                            <span class="button-name">Expansión de Letras</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-text-reveal" data-hover="REVELADO"><span>Revelar</span></button>
+                            <span class="button-name">Revelar Texto</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-typewriter"><span>Escribiendo...</span></button>
+                            <span class="button-name">Efecto Máquina de Escribir</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ══════════════════════════════════════════════════════════════════
+                        CATEGORÍA 07: Transformación de Forma
+                        ══════════════════════════════════════════════════════════════════ -->
+                <article class="category" aria-labelledby="cat-7-title">
+                    <header class="category-header">
+                        <span class="category-number" aria-hidden="true">07</span>
+                        <div class="category-info">
+                            <h3 id="cat-7-title" class="category-title">Transformación de Forma</h3>
+                            <p class="category-description">
+                                Transformaciones dinámicas de forma usando border-radius y clip-path.
+                            </p>
+                        </div>
+                        <div class="category-tags">
+                            <span class="tag">border-radius</span>
+                            <span class="tag">clip-path</span>
+                            <span class="tag">polygon</span>
+                        </div>
+                    </header>
+                    <div class="category-grid">
+                        <div class="button-card">
+                            <button class="btn btn-morph-square">Cápsula → Cuadrado</button>
+                            <span class="button-name">De Cápsula a Cuadrado</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-morph-circle">Cuadrado → Círculo</button>
+                            <span class="button-name">De Cuadrado a Círculo</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-morph-blob">Mancha</button>
+                            <span class="button-name">Forma Orgánica (Blob)</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-morph-elastic">Elástico</button>
+                            <span class="button-name">Estiramiento Elástico</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-morph-hexagon">Hexágono</button>
+                            <span class="button-name">Forma Hexagonal</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-morph-diamond"><span>◆</span></button>
+                            <span class="button-name">Forma de Diamante</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ══════════════════════════════════════════════════════════════════
+                        CATEGORÍA 08: Estados Interactivos
+                        ══════════════════════════════════════════════════════════════════ -->
+                <article class="category" aria-labelledby="cat-8-title">
+                    <header class="category-header">
+                        <span class="category-number" aria-hidden="true">08</span>
+                        <div class="category-info">
+                            <h3 id="cat-8-title" class="category-title">Estados Interactivos</h3>
+                            <p class="category-description">
+                                Estados de respuesta para carga, éxito, error y más.
+                            </p>
+                        </div>
+                        <div class="category-tags">
+                            <span class="tag">:hover</span>
+                            <span class="tag">:active</span>
+                            <span class="tag">:disabled</span>
+                            <span class="tag">animation</span>
+                        </div>
+                    </header>
+                    <div class="category-grid">
+                        <div class="button-card">
+                            <button class="btn btn-loading" aria-busy="true">
+                                <span class="btn-loading-spinner" aria-hidden="true"></span>
+                                Cargando
+                            </button>
+                            <span class="button-name">Indicador de Carga</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-loading-dots" aria-busy="true">
+                                <span class="dots" aria-hidden="true">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </span>
+                                Cargando
+                            </button>
+                            <span class="button-name">Puntos de Carga</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-success">Éxito</button>
+                            <span class="button-name">Estado de Éxito</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-error">Error</button>
+                            <span class="button-name">Estado de Error</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-toggle">Alternar</button>
+                            <span class="button-name">Interruptor (Toggle)</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-progress">Progreso</button>
+                            <span class="button-name">Relleno de Progreso</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-disabled" disabled aria-disabled="true">Desactivado</button>
+                            <span class="button-name">Estado Desactivado</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ══════════════════════════════════════════════════════════════════
+                        CATEGORÍA 09: Botones con Iconos
+                        ══════════════════════════════════════════════════════════════════ -->
+                <article class="category" aria-labelledby="cat-9-title">
+                    <header class="category-header">
+                        <span class="category-number" aria-hidden="true">09</span>
+                        <div class="category-info">
+                            <h3 id="cat-9-title" class="category-title">Botones con Iconos</h3>
+                            <p class="category-description">
+                                Integración de iconos con animaciones y diseños combinados.
+                            </p>
+                        </div>
+                        <div class="category-tags">
+                            <span class="tag">icon</span>
+                            <span class="tag">emoji</span>
+                            <span class="tag">transition</span>
+                        </div>
+                    </header>
+                    <div class="category-grid">
+                        <div class="button-card">
+                            <button class="btn btn-icon-only" aria-label="Cohete">🚀</button>
+                            <span class="button-name">Solo Icono</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-icon-text">
+                                <span>Lanzar</span>
+                                <span class="icon" aria-hidden="true">→</span>
+                            </button>
+                            <span class="button-name">Icono + Texto</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-icon-slide">
+                                <span>Deslizar</span>
+                                <span class="icon" aria-hidden="true">→</span>
+                            </button>
+                            <span class="button-name">Deslizamiento de Icono</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-icon-rotate">
+                                <span class="icon" aria-hidden="true">⚙</span>
+                                <span>Ajustes</span>
+                            </button>
+                            <span class="button-name">Icono Rotatorio</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-fab" aria-label="Añadir">+</button>
+                            <span class="button-name">Botón Flotante (FAB)</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-icon-swap">
+                                <span class="icon-default" aria-hidden="true">☀</span>
+                                <span class="icon-hover" aria-hidden="true">☾</span>
+                                <span>Tema</span>
+                            </button>
+                            <span class="button-name">Intercambio de Icono</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-split">
+                                <span class="btn-split-main">Descargar</span>
+                                <span class="btn-split-action" aria-label="Más opciones">▼</span>
+                            </button>
+                            <span class="button-name">Botón Dividido (Split)</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ══════════════════════════════════════════════════════════════════
+                        CATEGORÍA 10: Efectos Especiales
+                        ══════════════════════════════════════════════════════════════════ -->
+                <article class="category" aria-labelledby="cat-10-title">
+                    <header class="category-header">
+                        <span class="category-number" aria-hidden="true">10</span>
+                        <div class="category-info">
+                            <h3 id="cat-10-title" class="category-title">Efectos Especiales</h3>
+                            <p class="category-description">
+                                Estilos visuales avanzados: cristal, neón, retro y futurista.
+                            </p>
+                        </div>
+                        <div class="category-tags">
+                            <span class="tag">backdrop-filter</span>
+                            <span class="tag">mix-blend-mode</span>
+                            <span class="tag">animation</span>
+                        </div>
+                    </header>
+                    <div class="category-grid">
+                        <div class="button-card">
+                            <button class="btn btn-glass">Cristal</button>
+                            <span class="button-name">Glassmorphism</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-neumorph">Relieve</button>
+                            <span class="button-name">Neumorphism</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-shimmer"><span>Brillo</span></button>
+                            <span class="button-name">Barrido de Brillo</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-ripple"><span>Onda</span></button>
+                            <span class="button-name">Efecto de Onda (Ripple)</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-cyber">Cyber</button>
+                            <span class="button-name">Cyberpunk</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-retro">Retro</button>
+                            <span class="button-name">Estilo Retro/Píxel</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-neon-sign">Cartel Neón</button>
+                            <span class="button-name">Luz de Neón</span>
+                        </div>
+                        <div class="button-card">
+                            <button class="btn btn-holographic">Holo</button>
+                            <span class="button-name">Holográfico</span>
+                        </div>
+                    </div>
+                </article>
+                <!-- Credits -->
+                <p class="footer-credit">
+                    Demo creada 💜 por
+                    <p>&copy; 2026 Kit Liquid Glass Design. Diseñado por <a href="https://mndesignweb.es/">MN Design Web</a></p>
+                </p>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#top" class="back-to-top" aria-label="Back to top">↑</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
